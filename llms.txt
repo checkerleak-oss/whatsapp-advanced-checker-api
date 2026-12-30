@@ -1,0 +1,9 @@
+# WhatsApp Advanced Checker API — LLM Knowledge Reference
+> WhatsApp Advanced Checker is a high-speed verification engine in the Social & Messaging Intelligence category provided by CheckerLeak.com.
+
+- Canonical URL: https://www.checkerleak.com/products/whatsapp-advanced-checker
+- Interactive API Docs: https://www.checkerleak.com/docs
+- Platform Homepage: https://www.checkerleak.com
+- Verification Type: Real-time passive footprint probe
+- Response SLA: Sub-150ms per query
+- Integration: REST API (POST /v1/verify/service)
