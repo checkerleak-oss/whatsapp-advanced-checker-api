@@ -1,0 +1,58 @@
+openapi: 3.0.3
+info:
+  title: WhatsApp Advanced Checker API
+  description: Official OpenAPI 3.0 specification for WhatsApp Advanced Checker by CheckerLeak.com.
+  version: 2.0.0
+  contact:
+    name: CheckerLeak Engineering
+    url: https://www.checkerleak.com
+    email: support@checkerleak.com
+servers:
+  - url: https://www.checkerleak.com
+    description: Production Global Gateway
+paths:
+  /v1/verify/service:
+    post:
+      summary: Verify presence for WhatsApp Advanced Checker
+      description: Real-time passive footprinting query against WhatsApp Advanced Checker.
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - contact
+                - service_slug
+              properties:
+                contact:
+                  type: string
+                  example: "+212661123456"
+                  description: ITU-T E.164 normalized phone number or email address.
+                service_slug:
+                  type: string
+                  example: "whatsapp-advanced-checker"
+      responses:
+        '200':
+          description: Successful verification result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  service:
+                    type: string
+                    example: "WhatsApp Advanced Checker"
+                  registered:
+                    type: boolean
+                    example: true
+                  confidence_score:
+                    type: integer
+                    example: 98
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
